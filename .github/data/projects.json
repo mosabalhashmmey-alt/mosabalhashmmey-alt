@@ -1,3 +1,4 @@
+
 {
   "projects": [
     {
@@ -11,7 +12,7 @@
         "TypeScript",
         "Vite"
       ],
-      "repository": "https://github.com/mosabalhashmmey-alt/simple-todo-list",
+      "repository": "https://github.com/isubmx/simple-todo-list",
       "live_url": "",
       "featured": true
     },
@@ -27,7 +28,7 @@
         "Cloudflare",
         "GitHub"
       ],
-      "repository": "https://github.com/mosabalhashmmey-alt/madar-code-playground",
+      "repository": "https://github.com/isubmx/madar-code-playground",
       "live_url": "",
       "featured": true
     },
@@ -42,7 +43,7 @@
         "GitHub",
         "Cloudflare"
       ],
-      "repository": "https://github.com/mosabalhashmmey-alt/madar-labs-digital-studio",
+      "repository": "https://github.com/isubmx/madar-labs-digital-studio",
       "live_url": "",
       "featured": true
     },
@@ -58,8 +59,8 @@
         "SVG",
         "GitHub API"
       ],
-      "repository": "https://github.com/mosabalhashmmey-alt/mosabalhashmmey-alt",
-      "live_url": "https://github.com/mosabalhashmmey-alt",
+      "repository": "https://github.com/isubmx/isubmx",
+      "live_url": "https://github.com/isubmx",
       "featured": true
     }
   ]
