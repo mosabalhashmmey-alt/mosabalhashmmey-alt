@@ -13,7 +13,7 @@ from collections import defaultdict
 # GitHub data → dynamically generated SVG
 # ============================================================
 
-USERNAME = os.getenv("GITHUB_REPOSITORY_OWNER", "mosabalhashmmey-alt")
+USERNAME = os.getenv("GITHUB_REPOSITORY_OWNER", "isubmx")
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 
 OUTPUT_FILE = Path(".github/assets/live-engine.svg")
