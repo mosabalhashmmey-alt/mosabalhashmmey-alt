@@ -8,26 +8,27 @@ README_FILE = Path("README.md")
 
 TIMEOUT = 12
 
+
 TARGETS = [
     {
         "name": "Mussab Core",
-        "url": "https://raw.githubusercontent.com/mosabalhashmmey-alt/mosabalhashmmey-alt/main/.github/assets/mussab-core.svg",
+        "url": "https://raw.githubusercontent.com/isubmx/isubmx/main/.github/assets/mussab-core.svg",
     },
     {
         "name": "Live Engine",
-        "url": "https://raw.githubusercontent.com/mosabalhashmmey-alt/mosabalhashmmey-alt/main/.github/assets/live-engine.svg",
+        "url": "https://raw.githubusercontent.com/isubmx/isubmx/main/.github/assets/live-engine.svg",
     },
     {
         "name": "Project Command Center",
-        "url": "https://raw.githubusercontent.com/mosabalhashmmey-alt/mosabalhashmmey-alt/main/.github/assets/project-command-center.svg",
+        "url": "https://raw.githubusercontent.com/isubmx/isubmx/main/.github/assets/project-command-center.svg",
     },
     {
         "name": "Secret Terminal",
-        "url": "https://raw.githubusercontent.com/mosabalhashmmey-alt/mosabalhashmmey-alt/main/.github/assets/secret-terminal.svg",
+        "url": "https://raw.githubusercontent.com/isubmx/isubmx/main/.github/assets/secret-terminal.svg",
     },
     {
         "name": "Neon Contribution Snake",
-        "url": "https://raw.githubusercontent.com/mosabalhashmmey-alt/mosabalhashmmey-alt/output/github-contribution-grid-snake-dark.svg",
+        "url": "https://raw.githubusercontent.com/isubmx/isubmx/output/github-contribution-grid-snake-dark.svg",
     },
 ]
 
